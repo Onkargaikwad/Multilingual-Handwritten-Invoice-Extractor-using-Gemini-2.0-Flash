@@ -1,0 +1,6 @@
+pymupdf
+pillow
+streamlit
+python-dotenv
+langdetect
+google-generativeai
